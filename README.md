@@ -1,6 +1,23 @@
 ![Óscar Jesús Suárez González — Applied Statistics, Data Analytics and Software Development](assets/banner.svg)
 
-PhD researcher at Universitat Autònoma de Barcelona (UAB) and programming student at 42 Barcelona. My work combines quantitative research, statistical analysis, computational methods and software development.
+## About me
+
+<table>
+<tr>
+<td width="48%" valign="top">
+<img src="oscar_congreso.png" alt="Presenting quantitative research at an academic conference" width="440" />
+<br/><sub>Presenting research on unemployment and personal networks at an academic conference.</sub>
+</td>
+<td width="52%" valign="top">
+<b>From data to decisions</b><br/><br/>
+PhD researcher at Universitat Autònoma de Barcelona (UAB) and programming student at 42 Barcelona.<br/><br/>
+I combine applied statistics, data processing and software development with experience communicating analytical findings to different audiences.<br/><br/>
+<a href="https://www.linkedin.com/in/oscarj-suarez/">LinkedIn</a> · <a href="https://doi.org/10.34810/DATA3466">Published research data</a>
+</td>
+</tr>
+</table>
+
+### Languages & tools
 
 [![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)](https://www.r-project.org/) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
 
@@ -33,7 +50,7 @@ Two-person Python project developed with [p0luxx](https://github.com/p0luxx) at 
 
 **Engineering focus:** reusable core library, strategy pattern, separation of presentation and logic, strict typing and packaging.
 
-## Research and professional background
+## Research & communication
 
 - Quantitative and longitudinal research at UAB.
 - Administrative data processing, ETL and statistical reporting in public administration.
