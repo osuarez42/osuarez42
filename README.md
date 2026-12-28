@@ -5,8 +5,8 @@
 <table>
 <tr>
 <td width="48%" valign="top">
-<img src="oscar_congreso.png" alt="Presenting quantitative research at an academic conference" width="440" />
-<br/><sub>Presenting research on unemployment and personal networks at an academic conference.</sub>
+<img src="oscar_congreso.png" alt="Presenting quantitative research at an International Sociological Association (ISA) conference" width="440" />
+<br/><sub>Presenting quantitative research on unemployment and personal networks at an International Sociological Association (ISA) conference.</sub>
 </td>
 <td width="52%" valign="top">
 <b>From data to decisions</b><br/><br/>
