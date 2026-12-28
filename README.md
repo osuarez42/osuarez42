@@ -1,8 +1,8 @@
-# Óscar Jesús Suárez González
-
-**Applied Statistics · Data Analytics · Software Development**
+![Óscar Jesús Suárez González — Applied Statistics, Data Analytics and Software Development](assets/banner.svg)
 
 PhD researcher at Universitat Autònoma de Barcelona (UAB) and programming student at 42 Barcelona. My work combines quantitative research, statistical analysis, computational methods and software development.
+
+[![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)](https://www.r-project.org/) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-64748B?style=flat-square&logo=c&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-334155?style=flat-square&logo=linux&logoColor=white)
 
 ## Technical focus
 
@@ -17,13 +17,21 @@ PhD researcher at Universitat Autònoma de Barcelona (UAB) and programming stude
 
 ### [Fly-in](https://github.com/osuarez42/Fly-in)
 
+[![Fly-in project illustration](assets/fly-in.svg)](https://github.com/osuarez42/Fly-in)
+
 Graph-based drone-routing and scheduling simulation in Python, with capacity constraints, Dijkstra and Yen pathfinding, interactive visualization and automated tests.
 
 The documented benchmark results meet all nine mandatory performance thresholds, matching the reference optimum on six maps.
 
 ### [A-Maze-Ing](https://github.com/p0luxx/A-Maze-Ing)
 
-Collaborative Python project involving maze generation, randomized Prim's algorithm, depth-first search, terminal visualization and packaging.
+[![A-Maze-Ing project illustration](assets/maze.svg)](https://github.com/p0luxx/A-Maze-Ing)
+
+Two-person Python project developed with [p0luxx](https://github.com/p0luxx) at 42 Barcelona. A modular suite for procedural maze generation, solving, hexadecimal encoding and interactive terminal visualization.
+
+**My contributions:** terminal UI and ANSI controls, Pydantic configuration validation, Python wheel packaging, randomized Prim and randomized iterative DFS generation strategies.
+
+**Engineering focus:** reusable core library, strategy pattern, separation of presentation and logic, strict typing and packaging.
 
 ## Research and professional background
 
