@@ -6,7 +6,7 @@
 <tr>
 <td width="48%" valign="top">
 <img src="oscar_congreso.png" alt="Presenting quantitative research at an International Sociological Association (ISA) conference" width="440" />
-<br/><sub>Presenting quantitative research on unemployment and personal networks at an International Sociological Association (ISA) conference.</sub>
+<br/><sub>Presenting quantitative research on unemployment and personal networks at the 5th International Sociological Association (ISA) Forum of Sociology, Rabat, 2025.</sub>
 </td>
 <td width="52%" valign="top">
 <b>From data to decisions</b><br/><br/>
@@ -32,6 +32,30 @@ I combine applied statistics, data processing and software development with expe
 
 ## Selected projects
 
+### [CAPENRISG — Applied research at UAB](https://webs.uab.cat/capenrisg/)
+
+**Doctoral research · Longitudinal analytics · R**
+
+Research on youth employment trajectories, social networks and neighbourhood contexts within the CAPENRISG research framework (QUIT, UAB; PID2021-125218NB-I00). My work focuses on sequence analysis, clustering and interpreting patterns of labour-market vulnerability using R (TraMineR and WeightedCluster).
+
+**Research communication:** 5th ISA Forum of Sociology (Rabat, 2025) and CAPENRISG's knowledge-transfer event at UAB (May 2026), where I presented an analysis of precarious youth employment trajectories in Barcelona.
+
+[Project website](https://webs.uab.cat/capenrisg/) · [Conference contributions](https://webs.uab.cat/capenrisg/participacion-en-congresos/) · [UAB outreach programme](https://webs.uab.cat/capenrisg/wp-content/uploads/sites/423/2026/06/260515_Jornada-CAPENRISG.pdf)
+
+### [CAPENRISG — Longitudinal research dataset](https://doi.org/10.34810/DATA3466)
+
+**Data wrangling · Long-format data modelling · Research data publication (2026)**
+
+| Participants | Episodes | Variables |
+| :---: | :---: | :---: |
+| 100 | 1,605 | 245 |
+
+My individual contribution to this collaboratively authored dataset was to clean and restructure raw survey data into an event-level longitudinal database, create the data-processing log and prepare the final dataset for publication.
+
+The resulting database contains 1,117 education/employment episodes and 488 residential episodes, supporting longitudinal analysis of individual trajectories and personal networks.
+
+[Published dataset · DOI: 10.34810/DATA3466](https://doi.org/10.34810/DATA3466) · [Data and code documentation](https://dataverse.csuc.cat/dataset.xhtml?persistentId=doi%3A10.34810%2FDATA3466)
+
 ### [Fly-in](https://github.com/osuarez42/Fly-in)
 
 [![Fly-in project illustration](assets/fly-in.svg)](https://github.com/osuarez42/Fly-in)
@@ -56,8 +80,6 @@ Two-person Python project developed with [p0luxx](https://github.com/p0luxx) at 
 - Administrative data processing, ETL and statistical reporting in public administration.
 - Social and market research.
 - University teaching in quantitative research methods and data analysis.
-
-**Research output:** [CAPENRISG dataset](https://doi.org/10.34810/DATA3466)
 
 ---
 
